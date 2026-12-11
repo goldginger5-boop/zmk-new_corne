@@ -1,0 +1,4 @@
+config EYELASH_BT_NAME_SUFFIX
+    bool "Append the active BT profile number to the device name (e.g. Eyelash Corne-1)"
+    default y
+    depends on ZMK_BLE && BT_DEVICE_NAME_DYNAMIC && (!ZMK_SPLIT || ZMK_SPLIT_ROLE_CENTRAL)

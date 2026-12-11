@@ -46,6 +46,16 @@
         // + bottom-row mods Z/X/C/V = Ctrl/Opt/Cmd/Shift (mirrored on / . , M)
         // Bilateral: a mod only activates with a key on the opposite hand or a thumb key,
         // so same-hand rolls stay as letters and e.g. Cmd+C = hold right "," + C.
+        // Thumb Cmd: tap = ; / ' , hold = Cmd (Cornix thumb-cluster Cmd keys)
+        tcmd: thumb_cmd {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <250>;
+            quick-tap-ms = <150>;
+            bindings = <&kp>, <&kp>;
+        };
+
         hml: home_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -71,12 +81,6 @@
         };
 
         // TD1: tap Caps / hold L1 / double-tap toggle L1
-        td_caps: td_caps {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <250>;
-            bindings = <&lt LOWER CAPS>, <&tog LOWER>;
-        };
 
         // TD6: tap 英数(LANG2) / hold L3 / double-tap toggle L3
         td_eisu: td_eisu {
@@ -153,9 +157,9 @@
             display-name = "BASE";
             bindings = <
 &lt LOWER TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &none  &kp Y  &kp U  &kp I  &kp O  &kp P  &lt LOWER BSPC
-&td_caps  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHFT F  &kp G  &none  &none  &none  &kp H  &hmr RSHFT J  &hmr RGUI K  &hmr RALT L  &hmr RCTRL BSLH  &kp ENTER
+&lt LOWER SLASH  &hml LCTRL A  &hml LALT S  &hml LGUI D  &hml LSHFT F  &kp G  &none  &none  &none  &kp H  &hmr RSHFT J  &hmr RGUI K  &hmr RALT L  &hmr RCTRL BSLH  &kp ENTER
 &kp LSHFT  &hml LCTRL Z  &hml LALT X  &hml LGUI C  &hml LSHFT V  &kp B  &none  &none  &kp N  &hmr RSHFT M  &hmr RGUI COMMA  &hmr RALT DOT  &hmr RCTRL SLASH  &mt RSHFT MINUS
-&kp SEMI  &td_eisu  &kp SPACE  &kp SPACE  &td_kana  &kp SQT
+&tcmd LGUI SEMI  &td_eisu  &kp SPACE  &kp SPACE  &td_kana  &tcmd RGUI SQT
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -166,7 +170,7 @@
 &kp ESC  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &none  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp DEL
 &tog LOWER  &kp ESC  &kp TAB  &kp SPACE  &kp SPACE  &kp SPACE  &none  &none  &none  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &kp ENTER  &kp ENTER
 &kp LSHFT  &kp LS(LG(N4))  &kp LS(LG(S))  &kp LG(LA(K))  &kp DEL  &kp BSPC  &none  &none  &kp HOME  &kp PG_DN  &kp PG_UP  &kp END  &kp QMARK  &kp RSHFT
-&kp COLON  &td_eisu  &kp SPACE  &kp SPACE  &td_kana  &kp DQT
+&tcmd LGUI COLON  &td_eisu  &kp SPACE  &kp SPACE  &td_kana  &tcmd RGUI DQT
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -175,9 +179,10 @@
             display-name = "NUM";
             bindings = <
 &kp GRAVE  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &none  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp BSPC
-&kp CAPS  &none  &none  &none  &kp SEMI  &kp MINUS  &none  &none  &none  &kp EQUAL  &kp SQT  &none  &mkp MCLK  &mmv MOVE_UP  &kp ENTER
+&kp CAPS  &kp ESC  &kp TAB  &kp SPACE  &kp SEMI  &kp MINUS  &none  &none  &none  &kp EQUAL  &kp SQT  &none  &mkp MCLK  &mmv MOVE_UP  &kp ENTER
 &kp LSHFT  &kp LS(LG(N4))  &kp LS(LG(S))  &kp LG(LA(K))  &kp DEL  &kp BSPC  &none  &none  &none  &mkp RCLK  &mkp LCLK  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT
-&none  &to PAD  &kp SPACE  &kp SPACE  &tog NUM  &none
+&kp LGUI  &to PAD  &kp SPACE  &kp SPACE  &tog NUM  &kp RGUI
+
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -186,9 +191,10 @@
             display-name = "SYM";
             bindings = <
 &kp TILDE  &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT  &none  &kp CARET  &kp AMPS  &kp STAR  &kp LPAR  &kp RPAR  &kp BSPC
-&kp CAPS  &none  &none  &none  &kp COLON  &kp UNDER  &none  &none  &none  &kp PLUS  &kp DQT  &none  &none  &kp UP  &kp ENTER
+&kp CAPS  &kp ESC  &kp TAB  &kp SPACE  &kp COLON  &kp UNDER  &none  &none  &none  &kp PLUS  &kp DQT  &none  &none  &kp UP  &kp ENTER
 &kp LSHFT  &kp LS(LG(N4))  &kp LS(LG(S))  &kp LG(LA(K))  &kp DEL  &kp BSPC  &none  &none  &none  &none  &none  &kp LEFT  &kp DOWN  &kp RIGHT
-&none  &tog SYM  &kp SPACE  &kp SPACE  &to PAD  &none
+&kp LGUI  &tog SYM  &kp SPACE  &kp SPACE  &to PAD  &kp RGUI
+
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -196,10 +202,11 @@
         pad_layer {
             display-name = "NUMPAD";
             bindings = <
-&kp ESC  &none  &kp UP  &kp PG_UP  &none  &to DEV  &none  &kp KP_PLUS  &kp KP_SLASH  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp BSPC
-&bt BT_SEL 0  &kp LEFT  &kp DOWN  &kp RIGHT  &none  &none  &none  &none  &none  &kp KP_EQUAL  &kp KP_MULTIPLY  &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp ENTER
-&bt BT_SEL 1  &kp LS(LG(N4))  &kp LS(LG(S))  &kp PG_DN  &none  &none  &none  &none  &kp KP_DOT  &kp KP_COMMA  &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_MINUS
+&kp ESC  &none  &kp UP  &none  &kp PG_UP  &to DEV  &none  &kp KP_PLUS  &kp KP_SLASH  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp BSPC
+&none  &kp LEFT  &kp DOWN  &kp RIGHT  &none  &none  &none  &none  &none  &kp KP_EQUAL  &kp KP_MULTIPLY  &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp ENTER
+&none  &kp LS(LG(N4))  &kp LS(LG(S))  &kp LG(LA(K))  &kp PG_DN  &none  &none  &none  &kp KP_DOT  &kp KP_COMMA  &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_MINUS
 &to BASE  &to BASE  &kp SPACE  &kp SPACE  &kp KP_N0  &kp KP_N0
+
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
