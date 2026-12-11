@@ -14,7 +14,7 @@ layers:
   - O
   - P
   - {t: '$$mdi:backspace$$', h: LOWER}
-  - '&td_caps'
+  - {t: /, h: LOWER, s: '?'}
   - {t: A, h: '$$mdi:apple-keyboard-control$$'}
   - {t: S, h: '$$mdi:apple-keyboard-option$$'}
   - {t: D, h: LGUI}
@@ -43,12 +43,12 @@ layers:
   - {t: ., h: '$$mdi:apple-keyboard-option$$', s: '>'}
   - {t: /, h: '$$mdi:apple-keyboard-control$$', s: '?'}
   - {t: '-', h: '$$mdi:apple-keyboard-shift$$', s: _}
-  - {t: ;, s: ':'}
+  - {t: ;, h: LGUI, s: ':'}
   - '&td_eisu'
   - $$mdi:keyboard-space$$
   - $$mdi:keyboard-space$$
   - '&td_kana'
-  - {t: '''', s: '"'}
+  - {t: '''', h: RGUI, s: '"'}
   LOWER:
   - {t: '$$mdi:keyboard-esc$$', type: held}
   - F1
@@ -63,7 +63,7 @@ layers:
   - F9
   - F10
   - {t: '$$mdi:backspace-reverse-outline$$', type: held alternate}
-  - {t: LOWER, h: toggle}
+  - {t: LOWER, h: toggle, type: held alternate}
   - $$mdi:keyboard-esc$$
   - $$mdi:keyboard-tab$$
   - $$mdi:keyboard-space$$
@@ -92,12 +92,12 @@ layers:
   - END
   - '?'
   - $$mdi:apple-keyboard-shift$$
-  - ':'
+  - {t: ':', h: LGUI}
   - '&td_eisu'
   - $$mdi:keyboard-space$$
   - $$mdi:keyboard-space$$
   - '&td_kana'
-  - '"'
+  - {t: '"', h: RGUI}
   NUM:
   - {t: '`', s: '~'}
   - {t: '1', s: '!'}
@@ -113,9 +113,9 @@ layers:
   - {t: '0', s: )}
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:apple-keyboard-caps$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:keyboard-esc$$
+  - $$mdi:keyboard-tab$$
+  - $$mdi:keyboard-space$$
   - {t: ;, s: ':'}
   - {t: '-', s: _}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
@@ -141,12 +141,12 @@ layers:
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:menu-down$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - LGUI
   - {t: NUMPAD, h: toggle}
   - $$mdi:keyboard-space$$
   - $$mdi:keyboard-space$$
   - {t: NUM, h: toggle}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - RGUI
   SYM:
   - '~'
   - '!'
@@ -162,9 +162,9 @@ layers:
   - )
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:apple-keyboard-caps$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:keyboard-esc$$
+  - $$mdi:keyboard-tab$$
+  - $$mdi:keyboard-space$$
   - ':'
   - _
   - {t: '$$mdi:minus-circle-outline$$', type: none}
@@ -190,18 +190,18 @@ layers:
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - LGUI
   - {t: SYM, h: toggle}
   - $$mdi:keyboard-space$$
   - $$mdi:keyboard-space$$
   - {t: NUMPAD, h: toggle}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - RGUI
   NUMPAD:
   - $$mdi:keyboard-esc$$
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - $$mdi:arrow-up-bold$$
-  - PG UP
   - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - PG UP
   - {t: DEVICE, h: toggle}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - KP PLUS
@@ -210,7 +210,7 @@ layers:
   - KP 8
   - KP 9
   - {t: '$$mdi:backspace$$', type: backspace}
-  - {h: '1', s: '$$mdi:bluetooth-connect$$'}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
@@ -225,11 +225,11 @@ layers:
   - KP 5
   - KP 6
   - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {h: '2', s: '$$mdi:bluetooth-connect$$'}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: Sft+Gui+4, s: Sft+Gui+$}
   - Sft+Gui+S
+  - Gui+Alt+K
   - PG DN
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
