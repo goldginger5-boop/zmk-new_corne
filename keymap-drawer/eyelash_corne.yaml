@@ -1,235 +1,187 @@
 layout: {zmk_keyboard: eyelash_corne}
 layers:
-  QWERTY:
-  - {t: '$$mdi:keyboard-tab$$', h: SYMBOOL}
+  BASE:
+  - {t: '$$mdi:keyboard-tab$$', h: LOWER}
   - Q
   - W
   - E
   - R
   - T
-  - $$mdi:arrow-up-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - Y
   - U
   - I
   - O
   - P
-  - {t: '$$mdi:backspace$$', h: SYMBOOL}
-  - {t: '$$mdi:apple-keyboard-caps$$', h: '$$mdi:apple-keyboard-control$$'}
-  - A
-  - S
-  - D
-  - F
+  - {t: '$$mdi:backspace$$', h: LOWER}
+  - '&td_caps'
+  - {t: A, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: S, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: D, h: LGUI}
+  - {t: F, h: '$$mdi:apple-keyboard-shift$$'}
   - G
-  - $$mdi:arrow-left-bold$$
-  - {t: '$$mdi:keyboard-return$$', type: enter}
-  - $$mdi:arrow-right-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - H
-  - J
-  - K
-  - L
-  - {t: ;, s: ':'}
-  - {t: '''', s: '"'}
+  - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: K, h: RGUI}
+  - {t: L, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: \, h: '$$mdi:apple-keyboard-control$$', s: '|'}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:apple-keyboard-shift$$
   - {t: Z, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: X, h: LEFT WIN}
-  - C
-  - V
+  - {t: X, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: C, h: LGUI}
+  - {t: V, h: '$$mdi:apple-keyboard-shift$$'}
   - B
-  - $$mdi:keyboard-space$$
-  - $$mdi:arrow-down-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - N
-  - M
-  - '&td_l0_comma'
-  - '&td_l0_dot'
+  - {t: M, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: ',', h: RGUI, s: <}
+  - {t: ., h: '$$mdi:apple-keyboard-option$$', s: '>'}
   - {t: /, h: '$$mdi:apple-keyboard-control$$', s: '?'}
   - {t: '-', h: '$$mdi:apple-keyboard-shift$$', s: _}
-  - {t: SYMBOOL, h: SYMBOOL}
-  - $$mdi:apple-keyboard-option$$
+  - {t: ;, s: ':'}
+  - '&td_eisu'
   - $$mdi:keyboard-space$$
-  - RETURN
-  - {t: NUMBER, h: NUMBER}
-  - {t: FUNCTION, h: FUNCTION}
-  SYMBOOL:
+  - $$mdi:keyboard-space$$
+  - '&td_kana'
+  - {t: '''', s: '"'}
+  LOWER:
   - {t: '$$mdi:keyboard-esc$$', type: held}
-  - {t: '1', s: '!'}
-  - {t: '2', s: '@'}
-  - {t: '3', s: '#'}
-  - {t: '4', s: $}
-  - {t: '5', s: '%'}
-  - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
-  - {t: '6', s: ^}
-  - {t: '7', s: '&'}
-  - {t: '8', s: '*'}
-  - {t: '9', s: (}
-  - {t: '0', s: )}
-  - {t: '$$mdi:backspace-reverse-outline$$', type: held alternate}
-  - $$mdi:apple-keyboard-control$$
-  - Sft+1
-  - Sft+2
-  - Sft+3
-  - Sft+4
-  - {t: Sft+5, s: Sft+%}
-  - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
-  - $$mdi:mouse-left-click-outline$$
-  - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
-  - $$mdi:arrow-left-bold$$
-  - $$mdi:arrow-down-bold$$
-  - $$mdi:arrow-up-bold$$
-  - $$mdi:arrow-right-bold$$
-  - '&td_l1_minus'
-  - '&td_l1_equal'
-  - $$mdi:apple-keyboard-shift$$
-  - Sft+6
-  - Sft+7
-  - Sft+8
-  - $$mdi:backspace-reverse-outline$$
-  - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:volume-off$$
-  - {t: '$$mdi:menu-down$$', s: '$$mdi:mouse$$'}
-  - '&td_l1_n'
-  - '&td_l1_m'
-  - '&td_l1_comma'
-  - '&td_l1_dot'
-  - '&td_l1_backslash'
-  - {t: '-', h: '$$mdi:apple-keyboard-shift$$', s: _}
-  - {t: SYMBOOL, h: toggle, type: held alternate}
-  - $$mdi:apple-keyboard-option$$
-  - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: CONTROL, h: toggle}
-  - {t: QWERTY, h: toggle}
-  NUMBER:
-  - $$mdi:keyboard-tab$$
-  - PG UP
-  - $$mdi:arrow-up-bold$$
-  - HOME
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - KP PLUS
-  - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
-  - KP PLUS
-  - KP 7
-  - KP 8
-  - KP 9
-  - KP ASTERISK
-  - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:apple-keyboard-control$$
-  - $$mdi:arrow-left-bold$$
-  - $$mdi:arrow-down-bold$$
-  - $$mdi:arrow-right-bold$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - KP MINUS
-  - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
-  - $$mdi:mouse-left-click-outline$$
-  - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
-  - {t: ',', s: <}
-  - KP 4
-  - KP 5
-  - KP 6
-  - KP SLASH
-  - KP ENTER
-  - $$mdi:apple-keyboard-shift$$
-  - PG DN
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - END
-  - $$mdi:backspace-reverse-outline$$
-  - {t: '$$mdi:backspace$$', type: backspace}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:menu-down$$', s: '$$mdi:mouse$$'}
-  - KP DOT
-  - KP 1
-  - KP 2
-  - KP 3
-  - KP EQUAL
-  - $$mdi:keyboard-esc$$
-  - {t: QWERTY, h: toggle}
-  - $$mdi:apple-keyboard-option$$
-  - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: NUMBER, h: toggle, type: held}
-  - KP 0
-  FUNCTION:
-  - $$mdi:keyboard-tab$$
-  - Sft+1
-  - Sft+2
-  - Sft+3
-  - Sft+4
-  - Sft+5
-  - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
-  - Sft+6
-  - Sft+7
-  - Sft+8
-  - Sft+9
-  - Sft+0
-  - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:apple-keyboard-control$$
   - F1
   - F2
   - F3
   - F4
   - F5
-  - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
-  - $$mdi:mouse-left-click-outline$$
-  - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - F6
   - F7
   - F8
   - F9
   - F10
+  - {t: '$$mdi:backspace-reverse-outline$$', type: held alternate}
+  - {t: LOWER, h: toggle}
+  - $$mdi:keyboard-esc$$
+  - $$mdi:keyboard-tab$$
+  - $$mdi:keyboard-space$$
+  - $$mdi:keyboard-space$$
+  - $$mdi:keyboard-space$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-up-bold$$
+  - $$mdi:arrow-right-bold$$
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:apple-keyboard-shift$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: Sft+Gui+4, s: Sft+Gui+$}
+  - Sft+Gui+S
+  - Gui+Alt+K
   - $$mdi:backspace-reverse-outline$$
   - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:volume-off$$
-  - {t: '$$mdi:menu-down$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - F11
-  - F12
-  - $$mdi:keyboard-esc$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - $$mdi:apple-keyboard-option$$
+  - HOME
+  - PG DN
+  - PG UP
+  - END
+  - '?'
+  - $$mdi:apple-keyboard-shift$$
+  - ':'
+  - '&td_eisu'
   - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: QWERTY, h: toggle}
-  - {t: FUNCTION, h: toggle, type: held}
-  CONTROL:
-  - $$mdi:keyboard-tab$$
-  - '&mkp MB1'
-  - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
-  - '&mkp MB2'
-  - $$mdi:pan-up$$
+  - $$mdi:keyboard-space$$
+  - '&td_kana'
+  - '"'
+  NUM:
+  - {t: '`', s: '~'}
+  - {t: '1', s: '!'}
+  - {t: '2', s: '@'}
+  - {t: '3', s: '#'}
+  - {t: '4', s: $}
+  - {t: '5', s: '%'}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '6', s: ^}
+  - {t: '7', s: '&'}
+  - {t: '8', s: '*'}
+  - {t: '9', s: (}
+  - {t: '0', s: )}
   - {t: '$$mdi:backspace$$', type: backspace}
-  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-caps$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: ;, s: ':'}
+  - {t: '-', s: _}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '=', s: +}
+  - {t: '''', s: '"'}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:mouse-scroll-wheel$$
+  - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - $$mdi:apple-keyboard-shift$$
+  - {t: Sft+Gui+4, s: Sft+Gui+$}
+  - Sft+Gui+S
+  - Gui+Alt+K
+  - $$mdi:backspace-reverse-outline$$
+  - {t: '$$mdi:backspace$$', type: backspace}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:mouse-right-click-outline$$
+  - $$mdi:mouse-left-click-outline$$
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:menu-down$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
-  - $$mdi:pan-down$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: NUMPAD, h: toggle}
+  - $$mdi:keyboard-space$$
+  - $$mdi:keyboard-space$$
+  - {t: NUM, h: toggle}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  SYM:
+  - '~'
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - {t: '$$mdi:backspace$$', type: backspace}
+  - $$mdi:apple-keyboard-caps$$
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - ':'
+  - _
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - +
+  - '"'
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - $$mdi:arrow-up-bold$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - $$mdi:apple-keyboard-shift$$
-  - $$mdi:pan-left$$
-  - '&mkp MB3'
-  - $$mdi:pan-right$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: Sft+Gui+4, s: Sft+Gui+$}
+  - Sft+Gui+S
+  - Gui+Alt+K
+  - $$mdi:backspace-reverse-outline$$
+  - {t: '$$mdi:backspace$$', type: backspace}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
@@ -238,13 +190,61 @@ layers:
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: SYM, h: toggle}
+  - $$mdi:keyboard-space$$
+  - $$mdi:keyboard-space$$
+  - {t: NUMPAD, h: toggle}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  NUMPAD:
   - $$mdi:keyboard-esc$$
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - $$mdi:apple-keyboard-option$$
-  - $$mdi:keyboard-space$$
-  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - $$mdi:arrow-up-bold$$
+  - PG UP
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: DEVICE, h: toggle}
-  - {t: QWERTY, h: toggle}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - KP PLUS
+  - KP SLASH
+  - KP 7
+  - KP 8
+  - KP 9
+  - {t: '$$mdi:backspace$$', type: backspace}
+  - {h: '1', s: '$$mdi:bluetooth-connect$$'}
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - KP EQUAL
+  - KP MULTIPLY
+  - KP 4
+  - KP 5
+  - KP 6
+  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - {h: '2', s: '$$mdi:bluetooth-connect$$'}
+  - {t: Sft+Gui+4, s: Sft+Gui+$}
+  - Sft+Gui+S
+  - PG DN
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - KP DOT
+  - KP COMMA
+  - KP 1
+  - KP 2
+  - KP 3
+  - KP MINUS
+  - {t: BASE, h: toggle}
+  - {t: BASE, h: toggle}
+  - $$mdi:keyboard-space$$
+  - $$mdi:keyboard-space$$
+  - KP 0
+  - KP 0
   DEVICE:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {h: '1', s: '$$mdi:bluetooth-connect$$'}
@@ -282,78 +282,69 @@ layers:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - '&ug_swirl'
+  - '&ug_white'
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - BT CLR ALL
   - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: BASE, h: toggle}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: BASE, h: toggle}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - {t: QWERTY, h: toggle}
-  - {t: QWERTY, h: toggle}
 combos:
-- p: [4, 3]
-  k: Sft+9
-- p: [4, 3, 2]
-  k: Sft+[
-- p: [4, 3, 2, 1]
-  k: {t: '[', s: '{'}
-- p: [8, 9]
-  k: Sft+0
-- p: [8, 9, 10]
-  k: Sft+]
-- p: [8, 9, 10, 11]
-  k: {t: ']', s: '}'}
-- p: [16, 17]
+- p: [43, 46]
+  k: {t: NUMPAD, h: toggle}
+  l: [BASE, LOWER]
+- p: [44, 45]
+  k: {t: BASE, h: toggle}
+  l: [LOWER, NUM, SYM, NUMPAD, DEVICE]
+- p: [17, 16]
   k: $$mdi:keyboard-space$$
-- p: [16, 15, 17]
+  l: [BASE]
+- p: [17, 16, 15]
   k: $$mdi:keyboard-tab$$
-- p: [16, 15, 14, 17]
+  l: [BASE]
+- p: [17, 16, 15, 14]
   k: $$mdi:keyboard-esc$$
+  l: [BASE]
 - p: [23, 24]
   k: {t: '$$mdi:backspace$$', type: backspace}
+  l: [BASE]
 - p: [23, 24, 25]
   k: $$mdi:backspace-reverse-outline$$
+  l: [BASE]
 - p: [23, 24, 25, 26]
   k: {t: '$$mdi:keyboard-return$$', type: enter}
+  l: [BASE]
 - p: [32, 31]
-  k: {t: '=', s: +}
+  k: (
+  l: [BASE]
 - p: [32, 31, 30]
-  k: {t: \, s: '|'}
-- p: [29, 30, 31, 32]
-  k: {t: '`', s: '~'}
+  k: '{'
+  l: [BASE]
+- p: [32, 31, 30, 29]
+  k: {t: '[', s: '{'}
+  l: [BASE]
 - p: [37, 38]
-  k: Sft+=
+  k: )
+  l: [BASE]
 - p: [37, 38, 39]
-  k: Sft+\
+  k: '}'
+  l: [BASE]
 - p: [37, 38, 39, 40]
-  k: Sft+`
-- p: [17, 43]
-  k: Sft+-
-- p: [43, 32]
+  k: {t: ']', s: '}'}
+  l: [BASE]
+- p: [18, 22]
+  k: '?'
+  l: [BASE]
+- p: [33, 36]
   k: {t: '-', s: _}
-- p: [46, 23]
-  k: Sft+=
-- p: [46, 37]
-  k: {t: '=', s: +}
-- p: [44, 45]
-  k: {t: QWERTY, h: toggle}
-- p: [12, 41, 0, 28]
+  l: [BASE]
+- p: [5, 7]
+  k: {t: ., s: '>'}
+  l: [BASE]
+- p: [0, 12, 28, 41]
   k: '&soft_off'
-- p: [4, 8]
-  k: '&mc_email_00'
-- p: [3, 9]
-  k: '&mc_email_01'
-- p: [17, 23]
-  k: '&mc_parenthesis'
-- p: [16, 24]
-  k: '&mc_brace'
-- p: [14, 26]
-  k: '&mc_bracket'
-- p: [15, 25]
-  k: '&mc_bracket'
-- p: [17, 16, 23, 24]
-  k: '&mc_bracket'
